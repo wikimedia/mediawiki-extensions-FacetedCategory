@@ -11,7 +11,7 @@ use Wikimedia\TestingAccessWrapper;
  */
 class MainTest extends MediaWikiUnitTestCase {
 
-	public function provideSplitTerm() {
+	public static function provideSplitTerm() {
 		return [
 			[ null, 'plain text' ],
 			[ [ 'fo/o', 'ba/r' ], 'fo/o, ba/r' ],
